@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-05",
+ "checked": "2026-11-23",
  "exam": {
   "https://www.databricks.com/learn/certification/data-engineer-professional": {
    "date": null,
@@ -17,7 +17,7 @@
   }
  },
  "feeds": {
-  "https://docs.databricks.com/aws/en/feed.xml": "2026-11-04"
+  "https://docs.databricks.com/aws/en/feed.xml": "2026-11-23"
  },
  "urls": {
   "https://community.databricks.com/t5/certifications/ct-p/databricks-certifications": {
@@ -64,24 +64,24 @@
   },
   "https://dataengineerwiki.substack.com/p/databricks-data-engineer-professional": {
    "date": null,
-   "fails": 1,
+   "fails": 2,
    "final": "https://dataengineerwiki.substack.com/p/databricks-data-engineer-professional",
    "hash": null,
    "status": 403
   },
-  "https://docs.databricks.com/api/workspace/jobs/getrun": {
+  "https://docs.databricks.com/api/jobs/v2/get-run": {
    "date": null,
    "final": "https://docs.databricks.com/api/jobs/v2/get-run",
    "hash": null,
    "status": 200
   },
-  "https://docs.databricks.com/api/workspace/jobs/repairrun": {
+  "https://docs.databricks.com/api/jobs/v2/repair": {
    "date": null,
    "final": "https://docs.databricks.com/api/jobs/v2/repair",
    "hash": null,
    "status": 200
   },
-  "https://docs.databricks.com/api/workspace/pipelines/listpipelineevents": {
+  "https://docs.databricks.com/api/pipelines/v2/events": {
    "date": null,
    "final": "https://docs.databricks.com/api/pipelines/v2/events",
    "hash": null,
@@ -94,49 +94,55 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/admin/account-settings/audit-logs": {
-   "date": "2026-10-28",
+   "date": "2026-11-19",
    "final": "https://docs.databricks.com/aws/en/admin/account-settings/audit-logs",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/admin/governed-tags/": {
-   "date": "2026-10-12",
+   "date": "2026-11-17",
    "final": "https://docs.databricks.com/aws/en/admin/governed-tags/",
    "hash": null,
    "status": 200
   },
+  "https://docs.databricks.com/aws/en/admin/governed-tags/tag-propagation": {
+   "date": "2026-11-16",
+   "final": "https://docs.databricks.com/aws/en/admin/governed-tags/tag-propagation",
+   "hash": null,
+   "status": 200
+  },
   "https://docs.databricks.com/aws/en/admin/system-tables/": {
-   "date": "2026-11-04",
+   "date": "2026-11-18",
    "final": "https://docs.databricks.com/aws/en/admin/system-tables/",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/admin/system-tables/audit-logs": {
-   "date": "2026-11-03",
+   "date": "2026-11-19",
    "final": "https://docs.databricks.com/aws/en/admin/system-tables/audit-logs",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/admin/system-tables/billing": {
-   "date": "2026-10-18",
+   "date": "2026-11-19",
    "final": "https://docs.databricks.com/aws/en/admin/system-tables/billing",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/admin/system-tables/compute": {
-   "date": "2026-10-16",
+   "date": "2026-11-19",
    "final": "https://docs.databricks.com/aws/en/admin/system-tables/compute",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/admin/system-tables/jobs": {
-   "date": "2026-11-04",
+   "date": "2026-11-19",
    "final": "https://docs.databricks.com/aws/en/admin/system-tables/jobs",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/admin/system-tables/jobs-cost": {
-   "date": "2026-09-11",
+   "date": "2026-11-19",
    "final": "https://docs.databricks.com/aws/en/admin/system-tables/jobs-cost",
    "hash": null,
    "status": 200
@@ -148,13 +154,13 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/admin/system-tables/query-history": {
-   "date": "2026-11-04",
+   "date": "2026-11-19",
    "final": "https://docs.databricks.com/aws/en/admin/system-tables/query-history",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/admin/system-tables/warehouse-events": {
-   "date": "2026-10-16",
+   "date": "2026-11-19",
    "final": "https://docs.databricks.com/aws/en/admin/system-tables/warehouse-events",
    "hash": null,
    "status": 200
@@ -334,31 +340,31 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/clean-rooms/": {
-   "date": "2026-10-08",
+   "date": "2026-11-18",
    "final": "https://docs.databricks.com/aws/en/clean-rooms/",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/comments/": {
-   "date": "2026-10-06",
+   "date": "2026-11-06",
    "final": "https://docs.databricks.com/aws/en/comments/",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/compute/clusters-manage": {
-   "date": "2026-10-15",
+   "date": "2026-11-05",
    "final": "https://docs.databricks.com/aws/en/compute/clusters-manage",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/compute/configure": {
-   "date": "2026-11-02",
+   "date": "2026-11-06",
    "final": "https://docs.databricks.com/aws/en/compute/configure",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/compute/serverless/best-practices": {
-   "date": "2026-10-06",
+   "date": "2026-11-12",
    "final": "https://docs.databricks.com/aws/en/compute/serverless/best-practices",
    "hash": null,
    "status": 200
@@ -370,7 +376,7 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/compute/serverless/limitations": {
-   "date": "2026-11-02",
+   "date": "2026-11-17",
    "final": "https://docs.databricks.com/aws/en/compute/serverless/limitations",
    "hash": null,
    "status": 200
@@ -382,13 +388,13 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/connect/streaming/kafka": {
-   "date": "2026-09-11",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/connect/streaming/kafka",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/connect/streaming/kinesis": {
-   "date": "2026-11-04",
+   "date": "2026-11-19",
    "final": "https://docs.databricks.com/aws/en/connect/streaming/kinesis",
    "hash": null,
    "status": 200
@@ -400,8 +406,14 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/data-engineering/procedural-vs-declarative": {
-   "date": "2026-10-15",
+   "date": "2026-11-05",
    "final": "https://docs.databricks.com/aws/en/data-engineering/procedural-vs-declarative",
+   "hash": null,
+   "status": 200
+  },
+  "https://docs.databricks.com/aws/en/data-engineering/what-is-cdc": {
+   "date": "2026-11-13",
+   "final": "https://docs.databricks.com/aws/en/data-engineering/what-is-cdc",
    "hash": null,
    "status": 200
   },
@@ -442,13 +454,13 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/data-governance/unity-catalog/access-control/permissions-concepts": {
-   "date": "2026-09-11",
+   "date": "2026-11-09",
    "final": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/access-control/permissions-concepts",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/data-governance/unity-catalog/access-control/privileges-reference": {
-   "date": "2026-11-02",
+   "date": "2026-11-16",
    "final": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/access-control/privileges-reference",
    "hash": null,
    "status": 200
@@ -460,13 +472,13 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/data-governance/unity-catalog/data-classification": {
-   "date": "2026-10-29",
+   "date": "2026-11-19",
    "final": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/data-classification",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/data-governance/unity-catalog/filters-and-masks/": {
-   "date": "2026-10-09",
+   "date": "2026-11-06",
    "final": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/filters-and-masks/",
    "hash": null,
    "status": 200
@@ -483,74 +495,26 @@
    "hash": null,
    "status": 200
   },
-  "https://docs.databricks.com/aws/en/data-governance/unity-catalog/manage-privileges/privileges": {
-   "date": "2026-11-02",
-   "final": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/access-control/privileges-reference",
-   "hash": null,
-   "status": 200
-  },
   "https://docs.databricks.com/aws/en/database-objects/tags": {
-   "date": "2026-10-26",
+   "date": "2026-11-11",
    "final": "https://docs.databricks.com/aws/en/database-objects/tags",
    "hash": null,
    "status": 200
   },
-  "https://docs.databricks.com/aws/en/delta/clustering": {
-   "date": "2026-11-02",
-   "final": "https://docs.databricks.com/aws/en/tables/clustering",
-   "hash": null,
-   "status": 200
-  },
-  "https://docs.databricks.com/aws/en/delta/data-skipping": {
-   "date": "2026-10-20",
-   "final": "https://docs.databricks.com/aws/en/tables/data-skipping",
-   "hash": null,
-   "status": 200
-  },
-  "https://docs.databricks.com/aws/en/delta/deletion-vectors": {
-   "date": "2026-10-30",
-   "final": "https://docs.databricks.com/aws/en/tables/features/deletion-vectors",
-   "hash": null,
-   "status": 200
-  },
-  "https://docs.databricks.com/aws/en/delta/delta-change-data-feed": {
-   "date": "2026-10-09",
-   "final": "https://docs.databricks.com/aws/en/tables/features/change-data-feed",
-   "hash": null,
-   "status": 200
-  },
-  "https://docs.databricks.com/aws/en/delta/tune-file-size": {
-   "date": "2026-09-11",
-   "final": "https://docs.databricks.com/aws/en/tables/tune-file-size",
-   "hash": null,
-   "status": 200
-  },
-  "https://docs.databricks.com/aws/en/delta/vacuum": {
-   "date": "2026-09-11",
-   "final": "https://docs.databricks.com/aws/en/tables/operations/vacuum",
-   "hash": null,
-   "status": 200
-  },
   "https://docs.databricks.com/aws/en/dev-tools/bundles/": {
-   "date": "2026-09-11",
+   "date": "2026-11-05",
    "final": "https://docs.databricks.com/aws/en/dev-tools/bundles/",
    "hash": null,
    "status": 200
   },
-  "https://docs.databricks.com/aws/en/dev-tools/bundles/ci-cd": {
-   "date": "2026-10-07",
-   "final": "https://docs.databricks.com/aws/en/dev-tools/ci-cd",
-   "hash": null,
-   "status": 200
-  },
   "https://docs.databricks.com/aws/en/dev-tools/bundles/deployment-modes": {
-   "date": "2026-09-11",
+   "date": "2026-11-04",
    "final": "https://docs.databricks.com/aws/en/dev-tools/bundles/deployment-modes",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/dev-tools/bundles/job-task-types": {
-   "date": "2026-10-20",
+   "date": "2026-11-12",
    "final": "https://docs.databricks.com/aws/en/dev-tools/bundles/job-task-types",
    "hash": null,
    "status": 200
@@ -585,14 +549,20 @@
    "hash": null,
    "status": 200
   },
+  "https://docs.databricks.com/aws/en/dev-tools/ci-cd": {
+   "date": "2026-11-11",
+   "final": "https://docs.databricks.com/aws/en/dev-tools/ci-cd",
+   "hash": null,
+   "status": 200
+  },
   "https://docs.databricks.com/aws/en/dev-tools/ci-cd/github": {
-   "date": "2026-10-30",
+   "date": "2026-11-04",
    "final": "https://docs.databricks.com/aws/en/dev-tools/ci-cd/github",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/dev-tools/cli/bundle-commands": {
-   "date": "2026-10-29",
+   "date": "2026-11-04",
    "final": "https://docs.databricks.com/aws/en/dev-tools/cli/bundle-commands",
    "hash": null,
    "status": 200
@@ -622,7 +592,7 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/iceberg/": {
-   "date": "2026-11-02",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/iceberg/",
    "hash": null,
    "status": 200
@@ -645,26 +615,20 @@
    "hash": null,
    "status": 200
   },
-  "https://docs.databricks.com/aws/en/ingestion/cloud-object-storage/auto-loader/options": {
-   "date": "2026-11-02",
-   "final": "https://docs.databricks.com/aws/en/spark/api-options",
-   "hash": null,
-   "status": 200
-  },
   "https://docs.databricks.com/aws/en/ingestion/cloud-object-storage/auto-loader/production": {
-   "date": "2026-09-18",
+   "date": "2026-11-05",
    "final": "https://docs.databricks.com/aws/en/ingestion/cloud-object-storage/auto-loader/production",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ingestion/cloud-object-storage/auto-loader/schema": {
-   "date": "2026-09-11",
+   "date": "2026-11-05",
    "final": "https://docs.databricks.com/aws/en/ingestion/cloud-object-storage/auto-loader/schema",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/": {
-   "date": "2026-11-03",
+   "date": "2026-11-18",
    "final": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/",
    "hash": null,
    "status": 200
@@ -676,25 +640,25 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/faq": {
-   "date": "2026-11-03",
+   "date": "2026-11-16",
    "final": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/faq",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/kafka": {
-   "date": "2026-09-11",
+   "date": "2026-11-11",
    "final": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/kafka",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/mysql-source-setup": {
-   "date": "2026-10-18",
+   "date": "2026-11-16",
    "final": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/mysql-source-setup",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/postgresql-source-setup": {
-   "date": "2026-09-11",
+   "date": "2026-11-14",
    "final": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/postgresql-source-setup",
    "hash": null,
    "status": 200
@@ -705,26 +669,32 @@
    "hash": null,
    "status": 200
   },
+  "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/rabbitmq": {
+   "date": "2026-11-11",
+   "final": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/rabbitmq",
+   "hash": null,
+   "status": 200
+  },
   "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/sql-server-integrated-pipeline": {
-   "date": "2026-11-02",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/sql-server-integrated-pipeline",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/sql-server-limits": {
-   "date": "2026-10-19",
+   "date": "2026-11-10",
    "final": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/sql-server-limits",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/sql-server-overview": {
-   "date": "2026-09-16",
+   "date": "2026-11-11",
    "final": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/sql-server-overview",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/sql-server-pipeline": {
-   "date": "2026-11-02",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/sql-server-pipeline",
    "hash": null,
    "status": 200
@@ -742,7 +712,7 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ingestion/overview": {
-   "date": "2026-10-07",
+   "date": "2026-11-05",
    "final": "https://docs.databricks.com/aws/en/ingestion/overview",
    "hash": null,
    "status": 200
@@ -754,85 +724,73 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/jobs/": {
-   "date": "2026-11-02",
+   "date": "2026-11-05",
    "final": "https://docs.databricks.com/aws/en/jobs/",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/jobs/compute": {
-   "date": "2026-09-15",
+   "date": "2026-11-17",
    "final": "https://docs.databricks.com/aws/en/jobs/compute",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/jobs/configure-job": {
-   "date": "2026-09-11",
+   "date": "2026-11-17",
    "final": "https://docs.databricks.com/aws/en/jobs/configure-job",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/jobs/diagnose-job-performance": {
-   "date": "2026-11-02",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/jobs/diagnose-job-performance",
    "hash": null,
    "status": 200
   },
-  "https://docs.databricks.com/aws/en/jobs/for-each": {
-   "date": "2026-11-02",
-   "final": "https://docs.databricks.com/aws/en/jobs/tasks/for-each",
-   "hash": null,
-   "status": 200
-  },
   "https://docs.databricks.com/aws/en/jobs/git": {
-   "date": "2026-09-11",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/jobs/git",
    "hash": null,
    "status": 200
   },
-  "https://docs.databricks.com/aws/en/jobs/if-else": {
-   "date": "2026-09-11",
-   "final": "https://docs.databricks.com/aws/en/jobs/tasks/if-else",
-   "hash": null,
-   "status": 200
-  },
   "https://docs.databricks.com/aws/en/jobs/job-parameters": {
-   "date": "2026-10-09",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/jobs/job-parameters",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/jobs/monitor": {
-   "date": "2026-11-02",
+   "date": "2026-11-05",
    "final": "https://docs.databricks.com/aws/en/jobs/monitor",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/jobs/notifications": {
-   "date": "2026-10-09",
+   "date": "2026-11-06",
    "final": "https://docs.databricks.com/aws/en/jobs/notifications",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/jobs/repair-job-failures": {
-   "date": "2026-10-09",
+   "date": "2026-11-05",
    "final": "https://docs.databricks.com/aws/en/jobs/repair-job-failures",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/jobs/run-if": {
-   "date": "2026-11-02",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/jobs/run-if",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/jobs/run-serverless-jobs": {
-   "date": "2026-10-09",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/jobs/run-serverless-jobs",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/jobs/task-values": {
-   "date": "2026-10-08",
+   "date": "2026-11-05",
    "final": "https://docs.databricks.com/aws/en/jobs/task-values",
    "hash": null,
    "status": 200
@@ -844,19 +802,25 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/jobs/tasks/for-each": {
-   "date": "2026-11-02",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/jobs/tasks/for-each",
    "hash": null,
    "status": 200
   },
+  "https://docs.databricks.com/aws/en/jobs/tasks/if-else": {
+   "date": "2026-09-11",
+   "final": "https://docs.databricks.com/aws/en/jobs/tasks/if-else",
+   "hash": null,
+   "status": 200
+  },
   "https://docs.databricks.com/aws/en/jobs/triggers": {
-   "date": "2026-10-29",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/jobs/triggers",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/large-language-models/ai-functions": {
-   "date": "2026-11-04",
+   "date": "2026-11-20",
    "final": "https://docs.databricks.com/aws/en/large-language-models/ai-functions",
    "hash": null,
    "status": 200
@@ -868,25 +832,31 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ldp/cdc": {
-   "date": "2026-10-09",
+   "date": "2026-11-10",
    "final": "https://docs.databricks.com/aws/en/ldp/cdc",
    "hash": null,
    "status": 200
   },
+  "https://docs.databricks.com/aws/en/ldp/cdc-bitemporal": {
+   "date": "2026-11-09",
+   "final": "https://docs.databricks.com/aws/en/ldp/cdc-bitemporal",
+   "hash": null,
+   "status": 200
+  },
   "https://docs.databricks.com/aws/en/ldp/concepts/": {
-   "date": "2026-10-13",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/ldp/concepts/",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ldp/concepts/flows": {
-   "date": "2026-09-11",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/ldp/concepts/flows",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ldp/concepts/materialized-views": {
-   "date": "2026-10-15",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/ldp/concepts/materialized-views",
    "hash": null,
    "status": 200
@@ -910,7 +880,7 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ldp/concepts/streaming-tables": {
-   "date": "2026-10-09",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/ldp/concepts/streaming-tables",
    "hash": null,
    "status": 200
@@ -922,44 +892,50 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ldp/developer/ldp-python-ref-apply-changes": {
-   "date": "2026-10-05",
+   "date": "2026-11-09",
    "final": "https://docs.databricks.com/aws/en/ldp/developer/ldp-python-ref-apply-changes",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ldp/developer/ldp-sql-ref-apply-changes-into": {
-   "date": "2026-10-05",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/ldp/developer/ldp-sql-ref-apply-changes-into",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ldp/developer/ldp-sql-ref-create-flow": {
-   "date": "2026-10-15",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/ldp/developer/ldp-sql-ref-create-flow",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ldp/developer/python-ref": {
-   "date": "2026-10-25",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/ldp/developer/python-ref",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ldp/event-hooks": {
-   "date": "2026-10-09",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/ldp/event-hooks",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ldp/expectation-patterns": {
-   "date": "2026-10-26",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/ldp/expectation-patterns",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ldp/expectations": {
-   "date": "2026-10-26",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/ldp/expectations",
+   "hash": null,
+   "status": 200
+  },
+  "https://docs.databricks.com/aws/en/ldp/gdpr": {
+   "date": "2026-11-13",
+   "final": "https://docs.databricks.com/aws/en/ldp/gdpr",
    "hash": null,
    "status": 200
   },
@@ -982,61 +958,55 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ldp/monitor-event-log-schema": {
-   "date": "2026-11-02",
+   "date": "2026-11-10",
    "final": "https://docs.databricks.com/aws/en/ldp/monitor-event-log-schema",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ldp/monitor-event-logs": {
-   "date": "2026-11-03",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/ldp/monitor-event-logs",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ldp/multi-file-editor": {
-   "date": "2026-10-09",
+   "date": "2026-11-19",
    "final": "https://docs.databricks.com/aws/en/ldp/multi-file-editor",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ldp/serverless": {
-   "date": "2026-10-12",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/ldp/serverless",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ldp/unit-testing": {
-   "date": "2026-10-12",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/ldp/unit-testing",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ldp/unity-catalog": {
-   "date": "2026-10-09",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/ldp/unity-catalog",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/ldp/updates": {
-   "date": "2026-09-11",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/ldp/updates",
    "hash": null,
    "status": 200
   },
-  "https://docs.databricks.com/aws/en/ldp/what-is-change-data-capture": {
-   "date": "2026-10-05",
-   "final": "https://docs.databricks.com/aws/en/data-engineering/what-is-cdc",
-   "hash": null,
-   "status": 200
-  },
   "https://docs.databricks.com/aws/en/libraries/": {
-   "date": "2026-11-02",
+   "date": "2026-11-17",
    "final": "https://docs.databricks.com/aws/en/libraries/",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/libraries/notebooks-python-libraries": {
-   "date": "2026-10-22",
+   "date": "2026-11-04",
    "final": "https://docs.databricks.com/aws/en/libraries/notebooks-python-libraries",
    "hash": null,
    "status": 200
@@ -1048,7 +1018,7 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/opensharing/": {
-   "date": "2026-10-27",
+   "date": "2026-11-18",
    "final": "https://docs.databricks.com/aws/en/opensharing/",
    "hash": null,
    "status": 200
@@ -1066,7 +1036,7 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/opensharing/create-share": {
-   "date": "2026-10-29",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/opensharing/create-share",
    "hash": null,
    "status": 200
@@ -1078,7 +1048,7 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/opensharing/read-data-databricks": {
-   "date": "2026-11-04",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/opensharing/read-data-databricks",
    "hash": null,
    "status": 200
@@ -1096,7 +1066,7 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/optimizations/predictive-optimization": {
-   "date": "2026-10-26",
+   "date": "2026-11-18",
    "final": "https://docs.databricks.com/aws/en/optimizations/predictive-optimization",
    "hash": null,
    "status": 200
@@ -1114,19 +1084,19 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/query-federation/": {
-   "date": "2026-09-29",
+   "date": "2026-11-12",
    "final": "https://docs.databricks.com/aws/en/query-federation/",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/query-federation/catalog-federation": {
-   "date": "2026-09-29",
+   "date": "2026-11-05",
    "final": "https://docs.databricks.com/aws/en/query-federation/catalog-federation",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/query-federation/database-federation": {
-   "date": "2026-09-18",
+   "date": "2026-11-05",
    "final": "https://docs.databricks.com/aws/en/query-federation/database-federation",
    "hash": null,
    "status": 200
@@ -1138,13 +1108,13 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/reference/jobs-api-2-2-updates": {
-   "date": "2026-09-11",
+   "date": "2026-11-05",
    "final": "https://docs.databricks.com/aws/en/reference/jobs-api-2-2-updates",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/release-notes/dlt/2026": {
-   "date": "2026-10-23",
+   "date": "2026-11-16",
    "final": "https://docs.databricks.com/aws/en/release-notes/dlt/2026",
    "hash": null,
    "status": 200
@@ -1162,25 +1132,25 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/release-notes/product/2026/june": {
-   "date": "2026-10-29",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/release-notes/product/2026/june",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/release-notes/product/2026/may": {
-   "date": "2026-10-29",
+   "date": "2026-11-04",
    "final": "https://docs.databricks.com/aws/en/release-notes/product/2026/may",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/release-notes/product/2026/october": {
-   "date": "2026-11-04",
+   "date": "2026-11-18",
    "final": "https://docs.databricks.com/aws/en/release-notes/product/2026/october",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/release-notes/product/2026/september": {
-   "date": "2026-11-01",
+   "date": "2026-11-18",
    "final": "https://docs.databricks.com/aws/en/release-notes/product/2026/september",
    "hash": null,
    "status": 200
@@ -1191,7 +1161,7 @@
    "hash": null,
    "status": 200
   },
-  "https://docs.databricks.com/aws/en/repos/ci-cd-techniques-with-repos": {
+  "https://docs.databricks.com/aws/en/repos/ci-cd": {
    "date": "2026-09-11",
    "final": "https://docs.databricks.com/aws/en/repos/ci-cd",
    "hash": null,
@@ -1204,14 +1174,8 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/security/auth/access-control/": {
-   "date": "2026-10-20",
+   "date": "2026-11-18",
    "final": "https://docs.databricks.com/aws/en/security/auth/access-control/",
-   "hash": null,
-   "status": 200
-  },
-  "https://docs.databricks.com/aws/en/security/privacy/gdpr-delta": {
-   "date": "2026-10-09",
-   "final": "https://docs.databricks.com/aws/en/ldp/gdpr",
    "hash": null,
    "status": 200
   },
@@ -1233,6 +1197,12 @@
    "hash": null,
    "status": 200
   },
+  "https://docs.databricks.com/aws/en/spark/api-options": {
+   "date": "2026-11-19",
+   "final": "https://docs.databricks.com/aws/en/spark/api-options",
+   "hash": null,
+   "status": 200
+  },
   "https://docs.databricks.com/aws/en/sql/language-manual/delta-copy-into": {
    "date": "2026-09-11",
    "final": "https://docs.databricks.com/aws/en/sql/language-manual/delta-copy-into",
@@ -1246,7 +1216,7 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/sql/language-manual/delta-reorg-table": {
-   "date": "2026-09-11",
+   "date": "2026-11-17",
    "final": "https://docs.databricks.com/aws/en/sql/language-manual/delta-reorg-table",
    "hash": null,
    "status": 200
@@ -1264,13 +1234,13 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/sql/language-manual/functions/ai_mask": {
-   "date": "2026-11-02",
+   "date": "2026-11-06",
    "final": "https://docs.databricks.com/aws/en/sql/language-manual/functions/ai_mask",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/sql/language-manual/functions/ai_query": {
-   "date": "2026-10-06",
+   "date": "2026-11-05",
    "final": "https://docs.databricks.com/aws/en/sql/language-manual/functions/ai_query",
    "hash": null,
    "status": 200
@@ -1282,13 +1252,13 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/sql/language-manual/functions/read_files": {
-   "date": "2026-09-11",
+   "date": "2026-11-10",
    "final": "https://docs.databricks.com/aws/en/sql/language-manual/functions/read_files",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/sql/language-manual/functions/secret": {
-   "date": "2026-10-09",
+   "date": "2026-11-06",
    "final": "https://docs.databricks.com/aws/en/sql/language-manual/functions/secret",
    "hash": null,
    "status": 200
@@ -1342,13 +1312,13 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-syntax-ddl-create-sql-function": {
-   "date": "2026-11-03",
+   "date": "2026-11-06",
    "final": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-syntax-ddl-create-sql-function",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-syntax-ddl-create-streaming-table": {
-   "date": "2026-10-15",
+   "date": "2026-11-16",
    "final": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-syntax-ddl-create-streaming-table",
    "hash": null,
    "status": 200
@@ -1383,26 +1353,32 @@
    "hash": null,
    "status": 200
   },
+  "https://docs.databricks.com/aws/en/sql/mv-st/materialized": {
+   "date": "2026-11-05",
+   "final": "https://docs.databricks.com/aws/en/sql/mv-st/materialized",
+   "hash": null,
+   "status": 200
+  },
   "https://docs.databricks.com/aws/en/sql/user/alerts/": {
-   "date": "2026-10-15",
+   "date": "2026-11-18",
    "final": "https://docs.databricks.com/aws/en/sql/user/alerts/",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/sql/user/alerts/create": {
-   "date": "2026-11-03",
+   "date": "2026-11-18",
    "final": "https://docs.databricks.com/aws/en/sql/user/alerts/create",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/sql/user/queries/performance-insights": {
-   "date": "2026-10-08",
+   "date": "2026-11-17",
    "final": "https://docs.databricks.com/aws/en/sql/user/queries/performance-insights",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/sql/user/queries/query-profile": {
-   "date": "2026-09-11",
+   "date": "2026-11-19",
    "final": "https://docs.databricks.com/aws/en/sql/user/queries/query-profile",
    "hash": null,
    "status": 200
@@ -1414,13 +1390,13 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/structured-streaming/delta-lake": {
-   "date": "2026-10-15",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/structured-streaming/delta-lake",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/structured-streaming/foreach": {
-   "date": "2026-09-11",
+   "date": "2026-11-13",
    "final": "https://docs.databricks.com/aws/en/structured-streaming/foreach",
    "hash": null,
    "status": 200
@@ -1432,7 +1408,7 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/structured-streaming/triggers": {
-   "date": "2026-10-19",
+   "date": "2026-11-10",
    "final": "https://docs.databricks.com/aws/en/structured-streaming/triggers",
    "hash": null,
    "status": 200
@@ -1443,6 +1419,30 @@
    "hash": null,
    "status": 200
   },
+  "https://docs.databricks.com/aws/en/tables/clustering": {
+   "date": "2026-11-02",
+   "final": "https://docs.databricks.com/aws/en/tables/clustering",
+   "hash": null,
+   "status": 200
+  },
+  "https://docs.databricks.com/aws/en/tables/data-skipping": {
+   "date": "2026-10-20",
+   "final": "https://docs.databricks.com/aws/en/tables/data-skipping",
+   "hash": null,
+   "status": 200
+  },
+  "https://docs.databricks.com/aws/en/tables/features/change-data-feed": {
+   "date": "2026-10-09",
+   "final": "https://docs.databricks.com/aws/en/tables/features/change-data-feed",
+   "hash": null,
+   "status": 200
+  },
+  "https://docs.databricks.com/aws/en/tables/features/deletion-vectors": {
+   "date": "2026-11-06",
+   "final": "https://docs.databricks.com/aws/en/tables/features/deletion-vectors",
+   "hash": null,
+   "status": 200
+  },
   "https://docs.databricks.com/aws/en/tables/features/variant": {
    "date": "2026-09-11",
    "final": "https://docs.databricks.com/aws/en/tables/features/variant",
@@ -1450,14 +1450,26 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/tables/managed": {
-   "date": "2026-10-30",
+   "date": "2026-11-09",
    "final": "https://docs.databricks.com/aws/en/tables/managed",
+   "hash": null,
+   "status": 200
+  },
+  "https://docs.databricks.com/aws/en/tables/operations/vacuum": {
+   "date": "2026-11-06",
+   "final": "https://docs.databricks.com/aws/en/tables/operations/vacuum",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/tables/partitions": {
    "date": "2026-09-11",
    "final": "https://docs.databricks.com/aws/en/tables/partitions",
+   "hash": null,
+   "status": 200
+  },
+  "https://docs.databricks.com/aws/en/tables/tune-file-size": {
+   "date": "2026-09-11",
+   "final": "https://docs.databricks.com/aws/en/tables/tune-file-size",
    "hash": null,
    "status": 200
   },
@@ -1473,6 +1485,12 @@
    "hash": null,
    "status": 200
   },
+  "https://docs.databricks.com/aws/en/uc-semantics/metric-views/feature-availability": {
+   "date": "2026-11-09",
+   "final": "https://docs.databricks.com/aws/en/uc-semantics/metric-views/feature-availability",
+   "hash": null,
+   "status": 200
+  },
   "https://docs.databricks.com/aws/en/uc-semantics/metric-views/joins": {
    "date": "2026-10-29",
    "final": "https://docs.databricks.com/aws/en/uc-semantics/metric-views/joins",
@@ -1480,19 +1498,19 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/uc-semantics/metric-views/materialization": {
-   "date": "2026-10-28",
+   "date": "2026-11-11",
    "final": "https://docs.databricks.com/aws/en/uc-semantics/metric-views/materialization",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/uc-semantics/metric-views/query": {
-   "date": "2026-10-09",
+   "date": "2026-11-09",
    "final": "https://docs.databricks.com/aws/en/uc-semantics/metric-views/query",
    "hash": null,
    "status": 200
   },
   "https://docs.databricks.com/aws/en/udf/": {
-   "date": "2026-09-22",
+   "date": "2026-11-11",
    "final": "https://docs.databricks.com/aws/en/udf/",
    "hash": null,
    "status": 200
@@ -1504,7 +1522,7 @@
    "status": 200
   },
   "https://docs.databricks.com/aws/en/udf/unity-catalog": {
-   "date": "2026-10-01",
+   "date": "2026-11-06",
    "final": "https://docs.databricks.com/aws/en/udf/unity-catalog",
    "hash": null,
    "status": 200
@@ -1515,13 +1533,7 @@
    "hash": null,
    "status": 200
   },
-  "https://docs.databricks.com/aws/en/views/materialized": {
-   "date": "2026-10-28",
-   "final": "https://docs.databricks.com/aws/en/sql/mv-st/materialized",
-   "hash": null,
-   "status": 200
-  },
-  "https://docs.delta.io/latest/delta-clustering.html": {
+  "https://docs.delta.io/delta-clustering/": {
    "date": null,
    "final": "https://docs.delta.io/delta-clustering/",
    "hash": null,
