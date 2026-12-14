@@ -1,0 +1,1471 @@
+{
+ "date": "2026-12-14",
+ "hub": "databricks-dep-hub",
+ "verified": "2026-11-10",
+ "exam": [],
+ "releases": [
+  {
+   "feed": "Databricks release notes",
+   "title": "Replicate shared data across regions and clouds with OpenSharing Global Distribution (Beta)",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#replicate-shared-data-across-regions-and-clouds-with-opensharing-global-distribution-beta",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Flash in Genie Agents is generally available",
+   "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#flash-in-genie-agents-is-generally-available",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Genie Agents enhancements",
+   "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-agents-enhancements",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Genie One enhancements",
+   "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Send Lakewatch alerts to Slack",
+   "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#send-lakewatch-alerts-to-slack",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Set parameters for Lakewatch Content library rules",
+   "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#set-parameters-for-lakewatch-content-library-rules",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Genie Code tasks in Lakeflow Jobs are now available by default for workspaces with the compliance security profile enabled",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-code-tasks-in-lakeflow-jobs-are-now-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "OpenAI GPT-6.3 Astra is now available on Unity Gateway",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#openai-gpt-63-astra-is-now-available-on-unity-gateway",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Send Lakewatch alerts to Slack",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#send-lakewatch-alerts-to-slack",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Serverless Private Git is now generally available",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#serverless-private-git-is-now-generally-available",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Set parameters for Lakewatch Content library rules",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#set-parameters-for-lakewatch-content-library-rules",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "OpenAI GPT-6.3 Astra is now available on Unity Gateway",
+   "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#openai-gpt-63-astra-is-now-available-on-unity-gateway",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Genie for Industries is now generally available",
+   "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-for-industries-is-now-generally-available",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Lakewatch alert exports use serverless outbound IP addresses",
+   "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-alert-exports-use-serverless-outbound-ip-addresses",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Genie for Industries is now generally available",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#genie-for-industries-is-now-generally-available",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Get notifications for feature materialization jobs",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#get-notifications-for-feature-materialization-jobs",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Lakewatch alert exports use serverless outbound IP addresses",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakewatch-alert-exports-use-serverless-outbound-ip-addresses",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Read messages from Amazon SQS",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#read-messages-from-amazon-sqs",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "A managed ABAC policy will grant default access to Databricks-provided MCPs",
+   "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#a-managed-abac-policy-will-grant-default-access-to-databricks-provided-mcps",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Run Lakewatch cloud storage ingestion when files arrive",
+   "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#run-lakewatch-cloud-storage-ingestion-when-files-arrive",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Account-level URLs for your Databricks account (Public Preview)",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#account-level-urls-for-your-databricks-account-public-preview",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Base environments on classic compute are now in Public Preview",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#base-environments-on-classic-compute-are-now-in-public-preview",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "DeepSeek V4.1 Flash 1017 Fast is now available on Unity Gateway",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#deepseek-v41-flash-1017-fast-is-now-available-on-unity-gateway",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Limit Genie Search to specific users and groups",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#limit-genie-search-to-specific-users-and-groups",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Run Lakewatch cloud storage ingestion when files arrive",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#run-lakewatch-cloud-storage-ingestion-when-files-arrive",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "DeepSeek V4.1 Flash 1017 Fast is now available on Unity Gateway",
+   "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#deepseek-v41-flash-1017-fast-is-now-available-on-unity-gateway",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Delivered Spark event logs will soon record fewer job and stage properties",
+   "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#delivered-spark-event-logs-will-soon-record-fewer-job-and-stage-properties",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "General availability and billing for CustomerLake Campaign Agents",
+   "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#general-availability-and-billing-for-customerlake-campaign-agents",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Shared Serverless will soon be available by default for workspaces with the compliance security profile enabled",
+   "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#shared-serverless-will-soon-be-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Data Classification processes Japan workspace data within Japan",
+   "link": "https://docs.databricks.com/aws/en/release-notes/data-classification#data-classification-processes-japan-workspace-data-within-japan",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Lakewatch MITRE ATT&CK coverage",
+   "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-mitre-attck-coverage",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "ABAC on views is generally available",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#abac-on-views-is-generally-available",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Agent Memory History",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#agent-memory-history",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Attributed cost system table is in Beta",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#attributed-cost-system-table-is-in-beta",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Data Classification processes Japan workspace data within Japan",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#data-classification-processes-japan-workspace-data-within-japan",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Lakewatch MITRE ATT&CK coverage",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakewatch-mitre-attck-coverage",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Publishing metric views to Power BI is generally available",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#publishing-metric-views-to-power-bi-is-generally-available",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "TeamDesk connector is available in Beta",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#teamdesk-connector-is-available-in-beta",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "ABAC on views will soon be enabled by default for workspaces with the compliance security profile enabled",
+   "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#abac-on-views-will-soon-be-enabled-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Auto-scoping for personal access tokens is now generally available",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#auto-scoping-for-personal-access-tokens-is-now-generally-available",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "AWS Secrets Manager secrets in Unity Catalog are generally available",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#aws-secrets-manager-secrets-in-unity-catalog-are-generally-available",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "CAN VIEW permission for compute is generally available",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#can-view-permission-for-compute-is-generally-available",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Choose clustering keys on demand with OPTIMIZE EXTENDED (Beta)",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#choose-clustering-keys-on-demand-with-optimize-extended-beta",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Create and edit Lakeflow Designer files with consumer access (Beta)",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#create-and-edit-lakeflow-designer-files-with-consumer-access-beta",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Inspect service policy decisions in unified traces (Beta)",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#inspect-service-policy-decisions-in-unified-traces-beta",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Lineage for user-defined functions is now generally available",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lineage-for-user-defined-functions-is-now-generally-available",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Nest groups on the Lakeflow Designer canvas",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#nest-groups-on-the-lakeflow-designer-canvas",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Open Lakeflow Designer schedule jobs in Genie One tabs",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#open-lakeflow-designer-schedule-jobs-in-genie-one-tabs",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Profile the full dataset in the background in Lakeflow Designer",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#profile-the-full-dataset-in-the-background-in-lakeflow-designer",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Repair finished tasks in running job runs",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#repair-finished-tasks-in-running-job-runs",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Run per-micro-batch operations with streaming_batch_id() (GA)",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#run-per-micro-batch-operations-with-streaming_batch_id-ga",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Scoped OAuth secrets for service principals are generally available",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#scoped-oauth-secrets-for-service-principals-are-generally-available",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Unity Catalog secrets in Unity Catalog connections are generally available",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#unity-catalog-secrets-in-unity-catalog-connections-are-generally-available",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Web search in Genie Code and Genie One is now generally available",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#web-search-in-genie-code-and-genie-one-is-now-generally-available",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Zerobus Ingest MQTT endpoint is now generally available",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#zerobus-ingest-mqtt-endpoint-is-now-generally-available",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Databricks Runtime 19: December 7, 2026",
+   "link": "https://docs.databricks.com/aws/en/release-notes/runtime/19#databricks-runtime-19-december-7-2026",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Inspect service policy decisions in unified traces (Beta)",
+   "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#inspect-service-policy-decisions-in-unified-traces-beta",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "AWS Secrets Manager support in Unity Catalog will be enabled by default for workspaces with the compliance security profile",
+   "link": "https://docs.databricks.com/aws/en/release-notes/whats-coming#aws-secrets-manager-support-in-unity-catalog-will-be-enabled-by-default-for-workspaces-with-the-compliance-security-profile",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Analyze files in volumes with Genie Agents is generally available",
+   "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#analyze-files-in-volumes-with-genie-agents-is-generally-available",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "File upload in Genie One and Genie Agents is now available by default for workspaces with the compliance security profile enabled",
+   "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#file-upload-in-genie-one-and-genie-agents-is-now-available-by-default-for-workspaces-with-the-compliance-security-profile-enabled",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Lakewatch enrichments",
+   "link": "https://docs.databricks.com/aws/en/release-notes/lakewatch#lakewatch-enrichments",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Amazon Ergo 1.0 is now available on Unity Gateway",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#amazon-ergo-10-is-now-available-on-unity-gateway",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Apply AI guardrails across Unity Catalog catalogs and schemas (Beta)",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#apply-ai-guardrails-across-unity-catalog-catalogs-and-schemas-beta",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Choose models and reasoning effort across Genie",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#choose-models-and-reasoning-effort-across-genie",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Lakewatch enrichments",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#lakewatch-enrichments",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Query the cost of your usage with the cost system table (Beta)",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#query-the-cost-of-your-usage-with-the-cost-system-table-beta",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Amazon Ergo 1.0 is now available on Unity Gateway",
+   "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#amazon-ergo-10-is-now-available-on-unity-gateway",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Apply AI guardrails across Unity Catalog catalogs and schemas (Beta)",
+   "link": "https://docs.databricks.com/aws/en/release-notes/unity-gateway#apply-ai-guardrails-across-unity-catalog-catalogs-and-schemas-beta",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Custom tooltips for dashboard charts",
+   "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#custom-tooltips-for-dashboard-charts",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Dashboard enhancements",
+   "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Genie One enhancements",
+   "link": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-one-enhancements-1",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Configure native Claude Code and Codex settings (Beta)",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#configure-native-claude-code-and-codex-settings-beta",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "External knowledge sources are now generally available",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#external-knowledge-sources-are-now-generally-available",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Kafka-compatible APIs for Zerobus Ingest are now generally available",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#kafka-compatible-apis-for-zerobus-ingest-are-now-generally-available",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Monitor snapshot and change data capture (CDC) status in Lakeflow Connect database connector pipelines",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#monitor-snapshot-and-change-data-capture-cdc-status-in-lakeflow-connect-database-connector-pipelines",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Set a target freshness in Lakeflow pipelines (Beta)",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#set-a-target-freshness-in-lakeflow-pipelines-beta",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Slack and Microsoft Teams Genie app notification destinations are generally available",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#slack-and-microsoft-teams-genie-app-notification-destinations-are-generally-available",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Store your own Unity Gateway Skills in My Skills (Beta)",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#store-your-own-unity-gateway-skills-in-my-skills-beta",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "UNDROP CATALOG and UNDROP SCHEMA are generally available",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#undrop-catalog-and-undrop-schema-are-generally-available",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "Databricks release notes",
+   "title": "Use GitHub Copilot subscriptions and the Copilot app with Unity Gateway",
+   "link": "https://docs.databricks.com/aws/en/release-notes/product/2026/december#use-github-copilot-subscriptions-and-the-copilot-app-with-unity-gateway",
+   "date": "2026-12-03"
+  }
+ ],
+ "changed": [
+  {
+   "url": "https://docs.databricks.com/aws/en/admin/account-settings/audit-logs",
+   "why": "page updated 2026-12-11, content verified 2026-11-19",
+   "where": [
+    "src/data/topics/ops.json#ops#audit-workload",
+    "src/data/quiz/ops.json#ops-04"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/admin/system-tables/",
+   "why": "page updated 2026-12-09, content verified 2026-11-18",
+   "where": [
+    "src/data/topics/ops.json#ops#system-tables",
+    "src/data/topics/ops.json#ops#alerts",
+    "src/data/topics/optimize.json#optimize#managed-po",
+    "src/data/glossary-parts/ops.json#system-tables",
+    "src/data/cards/ops.json#ops-c01",
+    "src/data/cards/ops.json#ops-c22"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/admin/system-tables/audit-logs",
+   "why": "page updated 2026-12-07, content verified 2026-11-19",
+   "where": [
+    "src/data/topics/ops.json#ops#system-tables",
+    "src/data/topics/ops.json#ops#audit-workload",
+    "src/data/quiz/ops.json#ops-04",
+    "src/data/glossary-parts/ops.json#audit-log"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/admin/system-tables/billing",
+   "why": "page updated 2026-12-04, content verified 2026-11-19",
+   "where": [
+    "src/data/topics/ops.json#ops#system-tables",
+    "src/data/topics/ops.json#ops#cost-sql",
+    "src/data/topics/ops.json#ops#audit-workload",
+    "src/data/quiz/ops.json#ops-01",
+    "src/data/quiz/ops.json#ops-03",
+    "src/data/glossary-parts/ops.json#billing-usage",
+    "src/data/cards/ops.json#ops-c04"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/admin/system-tables/jobs-cost",
+   "why": "page updated 2026-12-04, content verified 2026-11-19",
+   "where": [
+    "src/data/topics/ops.json#ops#cost-sql",
+    "src/data/quiz/ops.json#ops-01",
+    "src/data/cards/ops.json#ops-c05"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/admin/system-tables/query-history",
+   "why": "page updated 2026-11-24, content verified 2026-11-19",
+   "where": [
+    "src/data/topics/ops.json#ops#system-tables",
+    "src/data/topics/ops.json#ops#audit-workload",
+    "src/data/quiz/ops.json#ops-16",
+    "src/data/glossary-parts/ops.json#query-history"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/admin/system-tables/warehouse-events",
+   "why": "page updated 2026-11-24, content verified 2026-11-19",
+   "where": [
+    "src/data/topics/ops.json#ops#system-tables"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/admin/usage/system-tables",
+   "why": "page updated 2026-12-04, content verified 2026-09-11",
+   "where": [
+    "src/data/topics/ops.json#ops#cost-sql",
+    "src/data/quiz/ops.json#ops-03"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/clean-rooms/",
+   "why": "page updated 2026-11-23, content verified 2026-11-18",
+   "where": [
+    "src/data/topics/ingest.json#ingest#clean-rooms",
+    "src/data/quiz/ingest.json#ing-10",
+    "src/data/glossary-parts/ingest.json#clean-rooms",
+    "src/data/cards/ingest.json#ing-c14"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/compute/clusters-manage",
+   "why": "page updated 2026-12-04, content verified 2026-11-05",
+   "where": [
+    "src/data/topics/ops.json#ops#diagnose",
+    "src/data/quiz/ops.json#ops-14",
+    "src/data/quiz/ops.json#ops-15"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/compute/configure",
+   "why": "page updated 2026-12-10, content verified 2026-11-06",
+   "where": [
+    "src/data/topics/ops.json#ops#diagnose",
+    "src/data/quiz/ops.json#ops-15",
+    "src/data/glossary-parts/ops.json#compute-log-delivery"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/compute/serverless/dependencies",
+   "why": "page updated 2026-11-06, content verified 2026-10-22",
+   "where": [
+    "src/data/topics/dev.json#dev#bundle-layout",
+    "src/data/topics/dev.json#dev#dep-where",
+    "src/data/topics/dev.json#dev#dep-debug",
+    "src/data/topics/dev.json#dev#serverless-compute",
+    "src/data/quiz/dev.json#dev-03",
+    "src/data/quiz/dev.json#dev-04",
+    "src/data/quiz/dev.json#dev-05",
+    "src/data/quiz/dev.json#dev-19",
+    "src/data/glossary-parts/dev.json#serverless-environment",
+    "src/data/cards/dev.json#dev-c04",
+    "src/data/cards/dev.json#dev-c05",
+    "src/data/cards/dev.json#dev-c06"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/compute/serverless/limitations",
+   "why": "page updated 2026-11-23, content verified 2026-11-17",
+   "where": [
+    "src/data/topics/dev.json#dev#dep-where",
+    "src/data/topics/dev.json#dev#serverless-compute",
+    "src/data/topics/ops.json#ops#diagnose",
+    "src/data/topics/optimize.json#optimize#disk-cache",
+    "src/data/quiz/dev.json#dev-24",
+    "src/data/quiz/ops.json#ops-13",
+    "src/data/quiz/ops.json#ops-16",
+    "src/data/quiz/optimize.json#opt-27",
+    "src/data/glossary-parts/dev.json#ansi-mode",
+    "src/data/cards/dev.json#dev-c21",
+    "src/data/cards/ops.json#ops-c19",
+    "src/data/cards/optimize.json#opt-c24"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/data-engineering/procedural-vs-declarative",
+   "why": "page updated 2026-12-04, content verified 2026-11-05",
+   "where": [
+    "src/data/topics/pipelines.json#pipelines#ss-vs-sdp",
+    "src/data/quiz/pipelines.json#pip-18"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac/common-patterns",
+   "why": "page updated 2026-11-30, content verified 2026-10-23",
+   "where": [
+    "src/data/topics/security.json#security#anonymize",
+    "src/data/quiz/security.json#sec-08",
+    "src/data/cards/security.json#sec-c13"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac/core-concepts",
+   "why": "page updated 2026-12-08, content verified 2026-10-29",
+   "where": [
+    "src/data/topics/security.json#security#abac",
+    "src/data/quiz/security.json#sec-04",
+    "src/data/quiz/security.json#sec-05",
+    "src/data/quiz/security.json#sec-10",
+    "src/data/glossary-parts/security.json#abac",
+    "src/data/cards/security.json#sec-c08",
+    "src/data/cards/security.json#sec-c09"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac/policies",
+   "why": "page updated 2026-12-08, content verified 2026-10-15",
+   "where": [
+    "src/data/topics/security.json#security#abac"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac/requirements",
+   "why": "page updated 2026-12-08, content verified 2026-11-04",
+   "where": [
+    "src/data/topics/security.json#security#abac",
+    "src/data/topics/security.json#security#pii-pipeline",
+    "src/data/quiz/security.json#sec-05",
+    "src/data/quiz/security.json#sec-06",
+    "src/data/quiz/security.json#sec-07",
+    "src/data/cards/security.json#sec-c10",
+    "src/data/cards/security.json#sec-c11",
+    "src/data/cards/security.json#sec-c21"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/access-control/permissions-concepts",
+   "why": "page updated 2026-12-03, content verified 2026-11-09",
+   "where": [
+    "src/data/topics/security.json#security#uc-hierarchy",
+    "src/data/topics/security.json#security#owner-manage",
+    "src/data/topics/security.json#security#least-privilege",
+    "src/data/topics/security.json#security#abac",
+    "src/data/quiz/security.json#sec-01",
+    "src/data/quiz/security.json#sec-16",
+    "src/data/quiz/security.json#sec-18",
+    "src/data/quiz/security.json#sec-19",
+    "src/data/quiz/security.json#sec-21",
+    "src/data/quiz/security.json#sec-22",
+    "src/data/glossary-parts/security.json#usage-privileges",
+    "src/data/glossary-parts/security.json#privilege-inheritance",
+    "src/data/glossary-parts/security.json#manage-privilege",
+    "src/data/glossary-parts/security.json#browse-privilege",
+    "src/data/cards/security.json#sec-c01",
+    "src/data/cards/security.json#sec-c02",
+    "src/data/cards/security.json#sec-c03",
+    "src/data/cards/security.json#sec-c04",
+    "src/data/cards/security.json#sec-c05",
+    "src/data/cards/security.json#sec-c19",
+    "src/data/cards/security.json#sec-c20"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/access-control/privileges-reference",
+   "why": "page updated 2026-11-26, content verified 2026-11-16",
+   "where": [
+    "src/data/topics/ingest.json#ingest#federation",
+    "src/data/topics/security.json#security#uc-hierarchy",
+    "src/data/quiz/ingest.json#ing-13",
+    "src/data/glossary-parts/ingest.json#uc-connection"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/data-classification",
+   "why": "page updated 2026-12-08, content verified 2026-11-19",
+   "where": [
+    "src/data/topics/security.json#security#pii-pipeline",
+    "src/data/quiz/security.json#sec-10",
+    "src/data/quiz/security.json#sec-12",
+    "src/data/quiz/security.json#sec-23",
+    "src/data/glossary-parts/security.json#data-classification",
+    "src/data/cards/security.json#sec-c17"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/data-governance/unity-catalog/manage-privileges",
+   "why": "page updated 2026-12-01, content verified 2026-10-15",
+   "where": [
+    "src/data/topics/security.json#security#uc-hierarchy",
+    "src/data/topics/security.json#security#owner-manage",
+    "src/data/quiz/security.json#sec-01"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/dev-tools/bundles/job-task-types",
+   "why": "page updated 2026-12-04, content verified 2026-11-12",
+   "where": [
+    "src/data/topics/dev.json#dev#control-flow",
+    "src/data/quiz/dev.json#dev-16",
+    "src/data/quiz/dev.json#dev-17"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/dev-tools/ci-cd/github",
+   "why": "page updated 2026-12-09, content verified 2026-11-04",
+   "where": [
+    "src/data/topics/ops.json#ops#git-cicd",
+    "src/data/quiz/ops.json#ops-22"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/dev-tools/cli/reference/pipelines-commands",
+   "why": "page updated 2026-12-08, content verified 2026-09-11",
+   "where": [
+    "src/data/topics/ops.json#ops#api-cli-sdk"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/external-access/external-for-pipelines",
+   "why": "page updated 2026-12-04, content verified 2026-10-30",
+   "where": [
+    "src/data/topics/ingest.json#ingest#cdc-targets",
+    "src/data/quiz/ingest.json#ing-04",
+    "src/data/cards/ingest.json#ing-c10"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/iceberg/",
+   "why": "page updated 2026-12-11, content verified 2026-11-13",
+   "where": [
+    "src/data/topics/ingest.json#ingest#sources",
+    "src/data/topics/ingest.json#ingest#cdc-targets"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/",
+   "why": "page updated 2026-12-08, content verified 2026-11-18",
+   "where": [
+    "src/data/topics/ingest.json#ingest#sources",
+    "src/data/topics/ingest.json#ingest#lfc-db",
+    "src/data/topics/ingest.json#ingest#lfc-config"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/faq",
+   "why": "page updated 2026-12-07, content verified 2026-11-16",
+   "where": [
+    "src/data/topics/ingest.json#ingest#lfc-config"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/kafka",
+   "why": "page updated 2026-11-25, content verified 2026-11-11",
+   "where": [
+    "src/data/topics/ingest.json#ingest#sources",
+    "src/data/topics/ingest.json#ingest#federation"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/mysql-source-setup",
+   "why": "page updated 2026-11-24, content verified 2026-11-16",
+   "where": [
+    "src/data/topics/ingest.json#ingest#lfc-db",
+    "src/data/cards/ingest.json#ing-c07"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/postgresql-source-setup",
+   "why": "page updated 2026-12-03, content verified 2026-11-14",
+   "where": [
+    "src/data/topics/ingest.json#ingest#lfc-db",
+    "src/data/quiz/ingest.json#ing-08",
+    "src/data/cards/ingest.json#ing-c08"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/sql-server-integrated-pipeline",
+   "why": "page updated 2026-12-07, content verified 2026-11-13",
+   "where": [
+    "src/data/topics/ingest.json#ingest#lfc-config"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/sql-server-limits",
+   "why": "page updated 2026-12-10, content verified 2026-11-10",
+   "where": [
+    "src/data/topics/ingest.json#ingest#lfc-db",
+    "src/data/quiz/ingest.json#ing-26",
+    "src/data/cards/ingest.json#ing-c22"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/sql-server-overview",
+   "why": "page updated 2026-12-07, content verified 2026-11-11",
+   "where": [
+    "src/data/topics/ingest.json#ingest#lfc-config",
+    "src/data/glossary-parts/ingest.json#integrated-cdc",
+    "src/data/cards/ingest.json#ing-c21"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ingestion/lakeflow-connect/sql-server-pipeline",
+   "why": "page updated 2026-12-03, content verified 2026-11-13",
+   "where": [
+    "src/data/topics/ingest.json#ingest#lfc-db",
+    "src/data/topics/ingest.json#ingest#lfc-config",
+    "src/data/quiz/ingest.json#ing-06",
+    "src/data/quiz/ingest.json#ing-07",
+    "src/data/cards/ingest.json#ing-c06"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ingestion/variant",
+   "why": "page updated 2026-11-23, content verified 2026-09-11",
+   "where": [
+    "src/data/topics/ingest.json#ingest#variant",
+    "src/data/quiz/ingest.json#ing-02",
+    "src/data/quiz/ingest.json#ing-18"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/jobs/git",
+   "why": "page updated 2026-12-11, content verified 2026-11-13",
+   "where": [
+    "src/data/topics/ops.json#ops#git-cicd",
+    "src/data/quiz/ops.json#ops-23",
+    "src/data/cards/ops.json#ops-c18"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/jobs/job-parameters",
+   "why": "page updated 2026-11-24, content verified 2026-11-13",
+   "where": [
+    "src/data/quiz/dev.json#dev-12",
+    "src/data/quiz/ops.json#ops-17"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/jobs/repair-job-failures",
+   "why": "page updated 2026-12-10, content verified 2026-11-05",
+   "where": [
+    "src/data/topics/ops.json#ops#repair",
+    "src/data/quiz/ops.json#ops-17",
+    "src/data/quiz/ops.json#ops-19",
+    "src/data/glossary-parts/ops.json#repair-run",
+    "src/data/cards/ops.json#ops-c13",
+    "src/data/cards/ops.json#ops-c25"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/large-language-models/ai-functions",
+   "why": "page updated 2026-12-07, content verified 2026-11-20",
+   "where": [
+    "src/data/topics/ingest.json#ingest#ai-functions",
+    "src/data/quiz/ingest.json#ing-20",
+    "src/data/quiz/ingest.json#ing-21",
+    "src/data/glossary-parts/ingest.json#ai-functions"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ldp/cdc",
+   "why": "page updated 2026-12-08, content verified 2026-11-10",
+   "where": [
+    "src/data/topics/ingest.json#ingest#cdc-targets",
+    "src/data/topics/pipelines.json#pipelines#names",
+    "src/data/topics/pipelines.json#pipelines#auto-cdc",
+    "src/data/topics/pipelines.json#pipelines#cdc-details",
+    "src/data/quiz/ingest.json#ing-05",
+    "src/data/quiz/pipelines.json#pip-11",
+    "src/data/quiz/pipelines.json#pip-12",
+    "src/data/quiz/pipelines.json#pip-13",
+    "src/data/quiz/pipelines.json#pip-14",
+    "src/data/quiz/pipelines.json#pip-15",
+    "src/data/quiz/pipelines.json#pip-16",
+    "src/data/glossary-parts/pipelines.json#auto-cdc",
+    "src/data/glossary-parts/pipelines.json#sequence-by",
+    "src/data/glossary-parts/pipelines.json#auto-cdc-from-snapshot",
+    "src/data/cards/pipelines.json#pip-c12",
+    "src/data/cards/pipelines.json#pip-c14",
+    "src/data/cards/pipelines.json#pip-c17"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ldp/concepts/flows",
+   "why": "page updated 2026-12-09, content verified 2026-11-13",
+   "where": [
+    "src/data/topics/pipelines.json#pipelines#flows",
+    "src/data/topics/pipelines.json#pipelines#cdc-details",
+    "src/data/quiz/pipelines.json#pip-04",
+    "src/data/quiz/pipelines.json#pip-26",
+    "src/data/glossary-parts/pipelines.json#flow",
+    "src/data/cards/pipelines.json#pip-c10"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ldp/concepts/pipeline-mode",
+   "why": "page updated 2026-12-07, content verified 2026-09-14",
+   "where": [
+    "src/data/topics/pipelines.json#pipelines#updates",
+    "src/data/topics/pipelines.json#pipelines#st-vs-mv",
+    "src/data/quiz/pipelines.json#pip-19"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ldp/developer/ldp-python-ref-apply-changes",
+   "why": "page updated 2026-12-03, content verified 2026-11-09",
+   "where": [
+    "src/data/topics/pipelines.json#pipelines#auto-cdc",
+    "src/data/topics/pipelines.json#pipelines#cdc-details",
+    "src/data/quiz/pipelines.json#pip-11",
+    "src/data/cards/pipelines.json#pip-c13",
+    "src/data/cards/pipelines.json#pip-c16"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ldp/developer/ldp-sql-ref-apply-changes-into",
+   "why": "page updated 2026-12-03, content verified 2026-11-13",
+   "where": [
+    "src/data/topics/pipelines.json#pipelines#auto-cdc",
+    "src/data/topics/pipelines.json#pipelines#cdc-details",
+    "src/data/quiz/pipelines.json#pip-13",
+    "src/data/quiz/pipelines.json#pip-26",
+    "src/data/cards/pipelines.json#pip-c15"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ldp/developer/ldp-sql-ref-create-flow",
+   "why": "page updated 2026-12-03, content verified 2026-11-13",
+   "where": [
+    "src/data/topics/pipelines.json#pipelines#flows",
+    "src/data/quiz/pipelines.json#pip-04",
+    "src/data/quiz/pipelines.json#pip-14",
+    "src/data/cards/pipelines.json#pip-c11"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ldp/developer/python-ref",
+   "why": "page updated 2026-12-07, content verified 2026-11-13",
+   "where": [
+    "src/data/topics/pipelines.json#pipelines#names",
+    "src/data/quiz/pipelines.json#pip-01",
+    "src/data/quiz/pipelines.json#pip-05",
+    "src/data/quiz/pipelines.json#pip-17",
+    "src/data/cards/pipelines.json#pip-c01",
+    "src/data/cards/pipelines.json#pip-c02",
+    "src/data/cards/pipelines.json#pip-c03"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ldp/expectation-patterns",
+   "why": "page updated 2026-12-08, content verified 2026-11-13",
+   "where": [
+    "src/data/topics/ingest.json#ingest#expectations",
+    "src/data/quiz/ingest.json#ing-23"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ldp/expectations",
+   "why": "page updated 2026-12-04, content verified 2026-11-13",
+   "where": [
+    "src/data/topics/ingest.json#ingest#expectations",
+    "src/data/quiz/ingest.json#ing-22",
+    "src/data/quiz/ingest.json#ing-23",
+    "src/data/quiz/ingest.json#ing-24",
+    "src/data/glossary-parts/ingest.json#expectations",
+    "src/data/cards/ingest.json#ing-c20"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ldp/gdpr",
+   "why": "page updated 2026-11-22, content verified 2026-11-13",
+   "where": [
+    "src/data/topics/security.json#security#anonymize",
+    "src/data/topics/security.json#security#purge",
+    "src/data/quiz/security.json#sec-09",
+    "src/data/quiz/security.json#sec-13",
+    "src/data/quiz/security.json#sec-14",
+    "src/data/quiz/security.json#sec-15",
+    "src/data/cards/security.json#sec-c16"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ldp/incremental-refresh",
+   "why": "page updated 2026-11-24, content verified 2026-10-28",
+   "where": [
+    "src/data/topics/pipelines.json#pipelines#st-vs-mv",
+    "src/data/quiz/pipelines.json#pip-06",
+    "src/data/quiz/pipelines.json#pip-07",
+    "src/data/quiz/pipelines.json#pip-09",
+    "src/data/quiz/pipelines.json#pip-25",
+    "src/data/glossary-parts/pipelines.json#incremental-refresh"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ldp/load",
+   "why": "page updated 2026-12-09, content verified 2026-10-19",
+   "where": [
+    "src/data/quiz/pipelines.json#pip-01"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ldp/monitor-event-logs",
+   "why": "page updated 2026-12-07, content verified 2026-11-13",
+   "where": [
+    "src/data/topics/ops.json#ops#cost-sql",
+    "src/data/topics/ops.json#ops#event-log",
+    "src/data/quiz/ops.json#ops-07",
+    "src/data/quiz/ops.json#ops-08",
+    "src/data/quiz/ops.json#ops-09",
+    "src/data/glossary-parts/ops.json#pipeline-event-log",
+    "src/data/cards/ops.json#ops-c09",
+    "src/data/cards/ops.json#ops-c10"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/ldp/unit-testing",
+   "why": "page updated 2026-12-08, content verified 2026-11-13",
+   "where": [
+    "src/data/topics/dev.json#dev#testing"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/libraries/notebooks-python-libraries",
+   "why": "page updated 2026-11-30, content verified 2026-11-04",
+   "where": [
+    "src/data/topics/dev.json#dev#dep-debug"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/opensharing/",
+   "why": "page updated 2026-11-25, content verified 2026-11-18",
+   "where": [
+    "src/data/topics/ingest.json#ingest#opensharing",
+    "src/data/topics/ingest.json#ingest#clean-rooms",
+    "src/data/quiz/ingest.json#ing-09",
+    "src/data/quiz/ingest.json#ing-11",
+    "src/data/glossary-parts/ingest.json#opensharing",
+    "src/data/cards/ingest.json#ing-c12"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/opensharing/create-recipient-token",
+   "why": "page updated 2026-11-24, content verified 2026-09-22",
+   "where": [
+    "src/data/topics/ingest.json#ingest#opensharing",
+    "src/data/quiz/ingest.json#ing-11",
+    "src/data/glossary-parts/ingest.json#d2o-sharing"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/opensharing/create-share",
+   "why": "page updated 2026-12-11, content verified 2026-11-13",
+   "where": [
+    "src/data/topics/ingest.json#ingest#opensharing",
+    "src/data/topics/ingest.json#ingest#clean-rooms",
+    "src/data/quiz/ingest.json#ing-09",
+    "src/data/glossary-parts/ingest.json#with-history",
+    "src/data/cards/ingest.json#ing-c13"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/opensharing/read-data-databricks",
+   "why": "page updated 2026-12-11, content verified 2026-11-13",
+   "where": [
+    "src/data/topics/ingest.json#ingest#opensharing"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/optimizations/predictive-optimization",
+   "why": "page updated 2026-12-04, content verified 2026-11-18",
+   "where": [
+    "src/data/topics/optimize.json#optimize#managed-po",
+    "src/data/quiz/optimize.json#opt-01",
+    "src/data/quiz/optimize.json#opt-02",
+    "src/data/quiz/optimize.json#opt-03",
+    "src/data/quiz/optimize.json#opt-25",
+    "src/data/glossary-parts/optimize.json#predictive-optimization",
+    "src/data/cards/optimize.json#opt-c01",
+    "src/data/cards/optimize.json#opt-c02",
+    "src/data/cards/optimize.json#opt-c21"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/query-federation/database-federation",
+   "why": "page updated 2026-12-02, content verified 2026-11-05",
+   "where": [
+    "src/data/topics/ingest.json#ingest#sources",
+    "src/data/topics/ingest.json#ingest#federation",
+    "src/data/quiz/ingest.json#ing-12",
+    "src/data/quiz/ingest.json#ing-13",
+    "src/data/glossary-parts/ingest.json#foreign-catalog",
+    "src/data/cards/ingest.json#ing-c16"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/release-notes/dlt/2026",
+   "why": "page updated 2026-11-23, content verified 2026-11-16",
+   "where": [
+    "src/data/topics/ingest.json#ingest#expectations",
+    "src/data/topics/pipelines.json#pipelines#updates"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/june",
+   "why": "page updated 2026-12-03, content verified 2026-11-13",
+   "where": [
+    "src/data/topics/ops.json#ops#alerts",
+    "src/data/quiz/ops.json#ops-11"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/may",
+   "why": "page updated 2026-12-07, content verified 2026-11-04",
+   "where": [
+    "src/data/topics/ops.json#ops#alerts"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/october",
+   "why": "page updated 2026-11-30, content verified 2026-11-18",
+   "where": [
+    "src/data/topics/ops.json#ops#diagnose",
+    "src/data/topics/security.json#security#abac",
+    "src/data/topics/security.json#security#tags-comments",
+    "src/data/quiz/security.json#sec-24"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september",
+   "why": "page updated 2026-12-03, content verified 2026-11-18",
+   "where": [
+    "src/data/topics/security.json#security#abac",
+    "src/data/quiz/security.json#sec-22"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/release-notes/serverless/environment-version/",
+   "why": "page updated 2026-12-09, content verified 2026-10-18",
+   "where": [
+    "src/data/topics/dev.json#dev#serverless-compute",
+    "src/data/glossary-parts/dev.json#environment-version"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/security/auth/access-control/",
+   "why": "page updated 2026-12-07, content verified 2026-11-18",
+   "where": [
+    "src/data/topics/security.json#security#least-privilege",
+    "src/data/quiz/security.json#sec-02",
+    "src/data/quiz/security.json#sec-03",
+    "src/data/quiz/security.json#sec-20",
+    "src/data/glossary-parts/security.json#workspace-acl",
+    "src/data/cards/security.json#sec-c06",
+    "src/data/cards/security.json#sec-c07",
+    "src/data/cards/security.json#sec-c18"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/spark/api-options",
+   "why": "page updated 2026-12-10, content verified 2026-11-19",
+   "where": [
+    "src/data/topics/ingest.json#ingest#sources",
+    "src/data/quiz/ingest.json#ing-03",
+    "src/data/cards/ingest.json#ing-c01"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/sql/language-manual/delta-optimize",
+   "why": "page updated 2026-12-01, content verified 2026-11-02",
+   "where": [
+    "src/data/topics/optimize.json#optimize#lc-sql",
+    "src/data/topics/optimize.json#optimize#table-layout",
+    "src/data/quiz/optimize.json#opt-18"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/sql/language-manual/functions/ai_mask",
+   "why": "page updated 2026-12-10, content verified 2026-11-06",
+   "where": [
+    "src/data/topics/security.json#security#pii-pipeline"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-syntax-ddl-comment",
+   "why": "page updated 2026-12-08, content verified 2026-10-09",
+   "where": [
+    "src/data/topics/security.json#security#tags-comments"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-syntax-ddl-create-materialized-view",
+   "why": "page updated 2026-12-04, content verified 2026-10-15",
+   "where": [
+    "src/data/topics/pipelines.json#pipelines#st-vs-mv",
+    "src/data/quiz/pipelines.json#pip-10"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-syntax-ddl-create-streaming-table",
+   "why": "page updated 2026-12-04, content verified 2026-11-16",
+   "where": [
+    "src/data/topics/security.json#security#pii-pipeline",
+    "src/data/quiz/security.json#sec-11"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/sql/mv-st/materialized",
+   "why": "page updated 2026-11-24, content verified 2026-11-05",
+   "where": [
+    "src/data/topics/optimize.json#optimize#dim-model"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/sql/user/alerts/create",
+   "why": "page updated 2026-11-23, content verified 2026-11-18",
+   "where": [
+    "src/data/topics/ops.json#ops#alerts",
+    "src/data/quiz/ops.json#ops-10"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/sql/user/queries/performance-insights",
+   "why": "page updated 2026-12-01, content verified 2026-11-17",
+   "where": [
+    "src/data/topics/optimize.json#optimize#query-profile",
+    "src/data/quiz/optimize.json#opt-12",
+    "src/data/quiz/optimize.json#opt-13",
+    "src/data/quiz/optimize.json#opt-14",
+    "src/data/quiz/optimize.json#opt-28",
+    "src/data/cards/optimize.json#opt-c15",
+    "src/data/cards/optimize.json#opt-c25"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/structured-streaming/foreach",
+   "why": "page updated 2026-12-04, content verified 2026-11-13",
+   "where": [
+    "src/data/topics/pipelines.json#pipelines#ss-vs-sdp",
+    "src/data/topics/pipelines.json#pipelines#exactly-once",
+    "src/data/quiz/pipelines.json#pip-20",
+    "src/data/quiz/pipelines.json#pip-22"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/structured-streaming/triggers",
+   "why": "page updated 2026-12-09, content verified 2026-11-10",
+   "where": [
+    "src/data/topics/dev.json#dev#serverless-compute",
+    "src/data/topics/pipelines.json#pipelines#ss-vs-sdp",
+    "src/data/quiz/pipelines.json#pip-19",
+    "src/data/quiz/pipelines.json#pip-23",
+    "src/data/cards/dev.json#dev-c23"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/structured-streaming/watermarks",
+   "why": "page updated 2026-12-04, content verified 2026-09-11",
+   "where": [
+    "src/data/topics/pipelines.json#pipelines#stateful",
+    "src/data/quiz/pipelines.json#pip-21",
+    "src/data/quiz/pipelines.json#pip-24"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/tables/clustering",
+   "why": "page updated 2026-12-01, content verified 2026-11-02",
+   "where": [
+    "src/data/topics/optimize.json#optimize#dv-lc-auto",
+    "src/data/topics/optimize.json#optimize#lc-sql",
+    "src/data/topics/optimize.json#optimize#lc-vs-partition",
+    "src/data/topics/optimize.json#optimize#table-layout",
+    "src/data/quiz/optimize.json#opt-05",
+    "src/data/quiz/optimize.json#opt-06",
+    "src/data/quiz/optimize.json#opt-12",
+    "src/data/quiz/optimize.json#opt-16",
+    "src/data/quiz/optimize.json#opt-18",
+    "src/data/quiz/optimize.json#opt-19",
+    "src/data/quiz/optimize.json#opt-26",
+    "src/data/glossary-parts/optimize.json#liquid-clustering",
+    "src/data/glossary-parts/optimize.json#automatic-liquid-clustering",
+    "src/data/glossary-parts/optimize.json#hierarchical-clustering",
+    "src/data/cards/optimize.json#opt-c03",
+    "src/data/cards/optimize.json#opt-c04",
+    "src/data/cards/optimize.json#opt-c05",
+    "src/data/cards/optimize.json#opt-c06",
+    "src/data/cards/optimize.json#opt-c22",
+    "src/data/cards/optimize.json#opt-c23"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/tables/features/change-data-feed",
+   "why": "page updated 2026-12-10, content verified 2026-10-09",
+   "where": [
+    "src/data/topics/ingest.json#ingest#cdc-targets",
+    "src/data/topics/optimize.json#optimize#cdf",
+    "src/data/topics/security.json#security#purge",
+    "src/data/quiz/ingest.json#ing-27",
+    "src/data/quiz/optimize.json#opt-09",
+    "src/data/quiz/optimize.json#opt-11",
+    "src/data/quiz/security.json#sec-15",
+    "src/data/glossary-parts/ingest.json#automatic-cdf",
+    "src/data/glossary-parts/optimize.json#change-data-feed",
+    "src/data/cards/ingest.json#ing-c23",
+    "src/data/cards/optimize.json#opt-c11",
+    "src/data/cards/optimize.json#opt-c13",
+    "src/data/cards/optimize.json#opt-c14"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/tables/features/deletion-vectors",
+   "why": "page updated 2026-12-07, content verified 2026-11-06",
+   "where": [
+    "src/data/topics/optimize.json#optimize#dv-lc-auto",
+    "src/data/topics/security.json#security#purge",
+    "src/data/quiz/optimize.json#opt-04",
+    "src/data/quiz/security.json#sec-13",
+    "src/data/glossary-parts/optimize.json#deletion-vectors",
+    "src/data/cards/optimize.json#opt-c07",
+    "src/data/cards/security.json#sec-c15"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/tables/managed",
+   "why": "page updated 2026-12-03, content verified 2026-11-09",
+   "where": [
+    "src/data/topics/optimize.json#optimize#managed-po",
+    "src/data/quiz/optimize.json#opt-01"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/tables/operations/vacuum",
+   "why": "page updated 2026-11-24, content verified 2026-11-06",
+   "where": [
+    "src/data/topics/optimize.json#optimize#dv-lc-auto",
+    "src/data/topics/optimize.json#optimize#disk-cache",
+    "src/data/topics/optimize.json#optimize#cdf",
+    "src/data/topics/optimize.json#optimize#table-layout",
+    "src/data/cards/optimize.json#opt-c08"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/tables/partitions",
+   "why": "page updated 2026-12-01, content verified 2026-09-11",
+   "where": [
+    "src/data/topics/optimize.json#optimize#lc-vs-partition",
+    "src/data/topics/optimize.json#optimize#table-layout",
+    "src/data/quiz/optimize.json#opt-06",
+    "src/data/quiz/optimize.json#opt-16",
+    "src/data/quiz/optimize.json#opt-17",
+    "src/data/quiz/optimize.json#opt-19",
+    "src/data/quiz/optimize.json#opt-20",
+    "src/data/cards/optimize.json#opt-c18"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/uc-semantics/metric-views/",
+   "why": "page updated 2026-11-24, content verified 2026-10-29",
+   "where": [
+    "src/data/topics/optimize.json#optimize#dim-model",
+    "src/data/quiz/optimize.json#opt-22",
+    "src/data/glossary-parts/optimize.json#metric-view"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/uc-semantics/metric-views/feature-availability",
+   "why": "page updated 2026-12-08, content verified 2026-11-09",
+   "where": [
+    "src/data/topics/optimize.json#optimize#dim-model"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/uc-semantics/metric-views/joins",
+   "why": "page updated 2026-11-24, content verified 2026-10-29",
+   "where": [
+    "src/data/topics/optimize.json#optimize#dim-model"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/uc-semantics/metric-views/materialization",
+   "why": "page updated 2026-11-23, content verified 2026-11-11",
+   "where": [
+    "src/data/topics/optimize.json#optimize#dim-model",
+    "src/data/quiz/optimize.json#opt-24",
+    "src/data/quiz/optimize.json#opt-29",
+    "src/data/cards/optimize.json#opt-c26"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/uc-semantics/metric-views/query",
+   "why": "page updated 2026-12-08, content verified 2026-11-09",
+   "where": [
+    "src/data/topics/optimize.json#optimize#dim-model",
+    "src/data/quiz/optimize.json#opt-23",
+    "src/data/cards/optimize.json#opt-c20"
+   ]
+  },
+  {
+   "url": "https://docs.databricks.com/aws/en/udf/unity-catalog",
+   "why": "page updated 2026-12-08, content verified 2026-11-06",
+   "where": [
+    "src/data/topics/dev.json#dev#dep-where",
+    "src/data/topics/dev.json#dev#udf-types",
+    "src/data/topics/dev.json#dev#uc-functions",
+    "src/data/quiz/dev.json#dev-08",
+    "src/data/quiz/dev.json#dev-11",
+    "src/data/glossary-parts/dev.json#uc-function",
+    "src/data/glossary-parts/dev.json#strict-isolation",
+    "src/data/cards/dev.json#dev-c11",
+    "src/data/cards/dev.json#dev-c12",
+    "src/data/cards/dev.json#dev-c13"
+   ]
+  }
+ ],
+ "broken": [],
+ "moved": [
+  {
+   "url": "https://github.com/pypa/packaging.python.org/blob/main/source/discussions/package-formats.rst",
+   "to": "https://github.com/python/packaging.python.org/blob/main/source/discussions/package-formats.rst",
+   "where": [
+    "src/data/topics/dev.json#dev#dep-where",
+    "src/data/quiz/dev.json#dev-05"
+   ]
+  }
+ ],
+ "unreachable": []
+}
